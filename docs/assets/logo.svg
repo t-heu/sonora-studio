@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-labelledby="title">
+  <title id="title">Sonora Studio</title>
+  <rect width="36" height="36" rx="12" fill="#b9f46e"/>
+  <g transform="translate(6 6)" fill="none" stroke="#182510" stroke-width="2.5" stroke-linecap="round">
+    <path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/>
+  </g>
+</svg>
